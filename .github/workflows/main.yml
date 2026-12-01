@@ -1,3 +1,4 @@
+
 name: Metrics
 on:
   schedule:
@@ -9,7 +10,7 @@ jobs:
     name: Metrics embeded
     runs-on: ubuntu-latest
     steps:
-    - uses: lowlighter/metrics@v3.28
+    - uses: lowlighter/metrics@v3.34
       with:
         filename: metrics.classic.svg
         token: ${{ secrets.METRICS_TOKEN }}
