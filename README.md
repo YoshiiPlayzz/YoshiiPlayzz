@@ -1,6 +1,6 @@
 ### Hi there 👋
 My name is Joshua
-I am 21 years old (10/23/02),
+I am 24 years old (10/23/02),
 I live near Frankfurt am Main, Germany and have been studying "Electrical Engineering and Information Technology" at the TU Darmstadt since October 1, 2022
 
 ![Metrics](https://github.com/YoshiiPlayzz/YoshiiPlayzz/blob/main/metrics.classic.svg)
@@ -23,9 +23,7 @@ I live near Frankfurt am Main, Germany and have been studying "Electrical Engine
 
 
 ### Finished/discontinued projects 
-* [Spotify Lightshow with Home Assistant](https://github.com/YoshiiPlayzz/spotify_light_show)
-  * little app that controls a specific light entity and syncs it with the current title playing on Spotify
-  * written in Python
+
 * [Home Plugin](https://github.com/YoshiiPlayzz/HomePlugin)
   * Easy to use Home plugin for Minecraft Spigot servers
   * Mending/special enchantment checker for libarians
@@ -68,7 +66,7 @@ I live near Frankfurt am Main, Germany and have been studying "Electrical Engine
 | 2017 - 2018 | Integrierte Gesamtschule Stierstadt | Hauptschulabschluss (high school diploma)
 | 2018 - 2019 | Integrierte Gesamtschule Stierstadt | Realschulabschluss (high school diploma)
 | 2019 - 2022 | Hochtaunusschule Oberursel  	      | **Abitur (general higher education entrance qualification)**
-| **2022 to probably 2025**    | Technische Universität Darmstadt    |  Electrical Engineering and Information Technology (etit), B.Sc.
+| **2022 to probably 2027**    | Technische Universität Darmstadt    |  Electrical Engineering and Information Technology (etit), B.Sc.
 
 
 
